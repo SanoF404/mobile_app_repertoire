@@ -1,1 +1,53 @@
-﻿{"@@locale":"fr","appTitle":"Contacts","search":"Rechercher un contact","addContact":"Ajouter un contact","firstName":"Prénom","lastName":"Nom","phone":"Téléphone","save":"Enregistrer","cancel":"Annuler","delete":"Supprimer","edit":"Modifier","empty":"Aucun contact. Ajoutez votre premier contact.","noResults":"Aucun résultat.","invalidPhone":"Numéro invalide","logout":"Se déconnecter","confirmDelete":"Supprimer ce contact ?","retry":"Réessayer","close":"Fermer","language":"العربية","duplicatePhone":"Ce numéro existe déjà."}
+{
+  "@@locale": "fr",
+  "appTitle": "Contacts",
+  "search": "Rechercher un contact",
+  "addContact": "Ajouter un contact",
+  "firstName": "Prénom",
+  "lastName": "Nom",
+  "phone": "Téléphone",
+  "save": "Enregistrer",
+  "cancel": "Annuler",
+  "delete": "Supprimer",
+  "edit": "Modifier",
+  "empty": "Aucun contact. Ajoutez votre premier contact.",
+  "noResults": "Aucun résultat.",
+  "invalidPhone": "Numéro invalide",
+  "logout": "Se déconnecter",
+  "confirmDelete": "Supprimer ce contact ?",
+  "retry": "Réessayer",
+  "close": "Fermer",
+  "language": "العربية",
+  "duplicatePhone": "Ce numéro existe déjà.",
+  "requiredField": "Obligatoire",
+  "detail": "Détail",
+  "editContact": "Modifier le contact",
+  "serverUnreachable": "Serveur injoignable. Vérifiez votre connexion.",
+  "requestTimeout": "Délai dépassé. Réessayez.",
+  "sessionExpired": "Session expirée. Reconnectez-vous.",
+  "unknownError": "Une erreur est survenue.",
+  "welcome": "Bienvenue",
+  "getStarted": "Commençons",
+  "emailAddress": "Adresse e-mail",
+  "password": "Mot de passe",
+  "confirmPassword": "Confirmer le mot de passe",
+  "signIn": "Se connecter",
+  "noAccount": "Pas de compte ? Créez-en un",
+  "haveAccount": "Déjà un compte ? Se connecter",
+  "createAccount": "Créer un compte",
+  "signUpFailed": "Création du compte impossible",
+  "fillBothFields": "Remplissez les deux champs.",
+  "fillAllFields": "Remplissez tous les champs.",
+  "invalidEmail": "Adresse e-mail invalide.",
+  "passwordTooShort": "Le mot de passe doit contenir au moins 8 caractères.",
+  "passwordsMismatch": "Les mots de passe ne correspondent pas.",
+  "ok": "OK",
+  "contactCount": "{count, plural, =0{Aucun contact} =1{1 contact} other{{count} contacts}}",
+  "@contactCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  }
+}

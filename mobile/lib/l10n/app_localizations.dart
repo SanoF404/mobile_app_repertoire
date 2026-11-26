@@ -211,6 +211,150 @@ abstract class AppLocalizations {
   /// In fr, this message translates to:
   /// **'Ce numéro existe déjà.'**
   String get duplicatePhone;
+
+  /// No description provided for @requiredField.
+  ///
+  /// In fr, this message translates to:
+  /// **'Obligatoire'**
+  String get requiredField;
+
+  /// No description provided for @detail.
+  ///
+  /// In fr, this message translates to:
+  /// **'Détail'**
+  String get detail;
+
+  /// No description provided for @editContact.
+  ///
+  /// In fr, this message translates to:
+  /// **'Modifier le contact'**
+  String get editContact;
+
+  /// No description provided for @serverUnreachable.
+  ///
+  /// In fr, this message translates to:
+  /// **'Serveur injoignable. Vérifiez votre connexion.'**
+  String get serverUnreachable;
+
+  /// No description provided for @requestTimeout.
+  ///
+  /// In fr, this message translates to:
+  /// **'Délai dépassé. Réessayez.'**
+  String get requestTimeout;
+
+  /// No description provided for @sessionExpired.
+  ///
+  /// In fr, this message translates to:
+  /// **'Session expirée. Reconnectez-vous.'**
+  String get sessionExpired;
+
+  /// No description provided for @unknownError.
+  ///
+  /// In fr, this message translates to:
+  /// **'Une erreur est survenue.'**
+  String get unknownError;
+
+  /// No description provided for @welcome.
+  ///
+  /// In fr, this message translates to:
+  /// **'Bienvenue'**
+  String get welcome;
+
+  /// No description provided for @getStarted.
+  ///
+  /// In fr, this message translates to:
+  /// **'Commençons'**
+  String get getStarted;
+
+  /// No description provided for @emailAddress.
+  ///
+  /// In fr, this message translates to:
+  /// **'Adresse e-mail'**
+  String get emailAddress;
+
+  /// No description provided for @password.
+  ///
+  /// In fr, this message translates to:
+  /// **'Mot de passe'**
+  String get password;
+
+  /// No description provided for @confirmPassword.
+  ///
+  /// In fr, this message translates to:
+  /// **'Confirmer le mot de passe'**
+  String get confirmPassword;
+
+  /// No description provided for @signIn.
+  ///
+  /// In fr, this message translates to:
+  /// **'Se connecter'**
+  String get signIn;
+
+  /// No description provided for @noAccount.
+  ///
+  /// In fr, this message translates to:
+  /// **'Pas de compte ? Créez-en un'**
+  String get noAccount;
+
+  /// No description provided for @haveAccount.
+  ///
+  /// In fr, this message translates to:
+  /// **'Déjà un compte ? Se connecter'**
+  String get haveAccount;
+
+  /// No description provided for @createAccount.
+  ///
+  /// In fr, this message translates to:
+  /// **'Créer un compte'**
+  String get createAccount;
+
+  /// No description provided for @signUpFailed.
+  ///
+  /// In fr, this message translates to:
+  /// **'Création du compte impossible'**
+  String get signUpFailed;
+
+  /// No description provided for @fillBothFields.
+  ///
+  /// In fr, this message translates to:
+  /// **'Remplissez les deux champs.'**
+  String get fillBothFields;
+
+  /// No description provided for @fillAllFields.
+  ///
+  /// In fr, this message translates to:
+  /// **'Remplissez tous les champs.'**
+  String get fillAllFields;
+
+  /// No description provided for @invalidEmail.
+  ///
+  /// In fr, this message translates to:
+  /// **'Adresse e-mail invalide.'**
+  String get invalidEmail;
+
+  /// No description provided for @passwordTooShort.
+  ///
+  /// In fr, this message translates to:
+  /// **'Le mot de passe doit contenir au moins 8 caractères.'**
+  String get passwordTooShort;
+
+  /// No description provided for @passwordsMismatch.
+  ///
+  /// In fr, this message translates to:
+  /// **'Les mots de passe ne correspondent pas.'**
+  String get passwordsMismatch;
+
+  /// No description provided for @ok.
+  ///
+  /// In fr, this message translates to:
+  /// **'OK'**
+  String get ok;
+
+  /// No description provided for @contactCount.
+  ///
+  /// In fr, this message translates to:
+  /// **'{count, plural, =0{Aucun contact} =1{1 contact} other{{count} contacts}}'**
+  String contactCount(int count);
 }
 
 class _AppLocalizationsDelegate

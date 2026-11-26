@@ -1,5 +1,5 @@
 name: repertoire_app
-description: "A new Flutter project."
+description: "Peopleo Contacts - répertoire de contacts Flutter (SQLite, API FastAPI, FR/AR)."
 # The following line prevents the package from being accidentally published to
 # pub.dev using `flutter pub publish`. This is preferred for private packages.
 publish_to: 'none' # Remove this line if you wish to publish to pub.dev
@@ -36,11 +36,12 @@ dependencies:
   cupertino_icons: ^1.0.8
   http: ^1.6.0
   provider: ^6.1.5
+  flutter_secure_storage: ^10.0.0
   sqflite: ^2.4.2
   path: ^1.9.1
-  flutter_secure_storage: ^10.0.0
   flutter_localizations:
     sdk: flutter
+  intl: any # version imposée par flutter_localizations
 
 dev_dependencies:
   flutter_test:
@@ -64,9 +65,6 @@ flutter:
   # the material Icons class.
   generate: true
   uses-material-design: true
-  assets:
-    - assets/donnees/liste_a.json
-    - assets/donnees/liste_b.json
 
   # To add assets to your application, add an assets section, like this:
   # assets:

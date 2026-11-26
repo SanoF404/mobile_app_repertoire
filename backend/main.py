@@ -80,7 +80,7 @@ def list_people(user: int=Depends(current_user)):
 def create_person(data: PersonIn,user: int=Depends(current_user)):
     try:
         with db() as conn: cur=conn.execute('INSERT INTO persons(nom,prenom,telephone,owner_id) VALUES(?,?,?,?)',(data.nom.strip(),data.prenom.strip(),data.telephone.strip(),user)); row=conn.execute('SELECT id,nom,prenom,telephone FROM persons WHERE id=?',(cur.lastrowid,)).fetchone()
-    except sqlite3.IntegrityError: raise HTTPException(409,'Ce numéro existe déjà')
+    except sqlite3.IntegrityError: raise HTTPException(400,'Ce numéro existe déjà')
     return dict(row)
 @app.get('/personnes/{person_id}',response_model=Person)
 def get_person(person_id:int,user:int=Depends(current_user)):
@@ -94,7 +94,7 @@ def update_person(person_id:int,data:PersonIn,user:int=Depends(current_user)):
             cur=conn.execute('UPDATE persons SET nom=?,prenom=?,telephone=? WHERE id=? AND owner_id=?',(data.nom.strip(),data.prenom.strip(),data.telephone.strip(),person_id,user))
             if not cur.rowcount: raise HTTPException(404,'Contact introuvable')
             row=conn.execute('SELECT id,nom,prenom,telephone FROM persons WHERE id=?',(person_id,)).fetchone()
-    except sqlite3.IntegrityError: raise HTTPException(409,'Ce numéro existe déjà')
+    except sqlite3.IntegrityError: raise HTTPException(400,'Ce numéro existe déjà')
     return dict(row)
 @app.delete('/personnes/{person_id}',status_code=204)
 def delete_person(person_id:int,user:int=Depends(current_user)):

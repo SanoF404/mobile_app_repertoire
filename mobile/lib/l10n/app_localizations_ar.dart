@@ -65,4 +65,87 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get duplicatePhone => 'هذا الرقم موجود بالفعل.';
+
+  @override
+  String get requiredField => 'مطلوب';
+
+  @override
+  String get detail => 'التفاصيل';
+
+  @override
+  String get editContact => 'تعديل جهة الاتصال';
+
+  @override
+  String get serverUnreachable => 'تعذّر الوصول إلى الخادم. تحقق من اتصالك.';
+
+  @override
+  String get requestTimeout => 'انتهت مهلة الطلب. أعد المحاولة.';
+
+  @override
+  String get sessionExpired => 'انتهت الجلسة. سجّل الدخول من جديد.';
+
+  @override
+  String get unknownError => 'حدث خطأ ما.';
+
+  @override
+  String get welcome => 'مرحبًا';
+
+  @override
+  String get getStarted => 'لنبدأ';
+
+  @override
+  String get emailAddress => 'البريد الإلكتروني';
+
+  @override
+  String get password => 'كلمة المرور';
+
+  @override
+  String get confirmPassword => 'تأكيد كلمة المرور';
+
+  @override
+  String get signIn => 'تسجيل الدخول';
+
+  @override
+  String get noAccount => 'ليس لديك حساب؟ أنشئ حسابًا';
+
+  @override
+  String get haveAccount => 'لديك حساب؟ سجّل الدخول';
+
+  @override
+  String get createAccount => 'إنشاء حساب';
+
+  @override
+  String get signUpFailed => 'تعذّر إنشاء الحساب';
+
+  @override
+  String get fillBothFields => 'يرجى ملء الحقلين.';
+
+  @override
+  String get fillAllFields => 'يرجى ملء جميع الحقول.';
+
+  @override
+  String get invalidEmail => 'عنوان بريد إلكتروني غير صالح.';
+
+  @override
+  String get passwordTooShort =>
+      'يجب أن تحتوي كلمة المرور على 8 أحرف على الأقل.';
+
+  @override
+  String get passwordsMismatch => 'كلمتا المرور غير متطابقتين.';
+
+  @override
+  String get ok => 'حسنًا';
+
+  @override
+  String contactCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count جهات اتصال',
+      two: 'جهتا اتصال',
+      one: 'جهة اتصال واحدة',
+      zero: 'لا توجد جهات اتصال',
+    );
+    return '$_temp0';
+  }
 }

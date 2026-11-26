@@ -1,4 +1,4 @@
-﻿.dart_tool/
+.dart_tool/
 build/
 android/.gradle/
 android/.kotlin/
@@ -19,6 +19,16 @@ backend/__pycache__/
 backend/.pytest_cache/
 backend/*.py[cod]
 backend/contacts.db
+backend/.env
 .vscode/
 **/.DS_Store
 **/Thumbs.db
+
+# Signature de l'application : ne jamais publier ces fichiers
+mobile/android/key.properties
+mobile/android/local.properties
+*.jks
+*.keystore
+
+# Journaux
+debug.log
