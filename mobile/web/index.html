@@ -1,46 +1,58 @@
 <!DOCTYPE html>
 <html>
+
 <head>
   <!--
-    If you are serving your web app in a path other than the root, change the
-    href value below to reflect the base path you are serving from.
+    Si l'application est hébergée dans un sous-dossier du serveur,
+    il faut adapter le chemin de base.
 
-    The path provided below has to start and end with a slash "/" in order for
-    it to work correctly.
+    Ce chemin doit commencer et se terminer par "/".
 
-    For more details:
-    * https://developer.mozilla.org/en-US/docs/Web/HTML/Element/base
-
-    This is a placeholder for base href that will be replaced by the value of
-    the `--base-href` argument provided to `flutter build`.
+    Flutter remplacera cette valeur pendant la compilation Web
+    avec la valeur fournie par l'option --base-href.
   -->
   <base href="$FLUTTER_BASE_HREF">
 
+  <!-- Définit l'encodage des caractères en UTF-8 -->
   <meta charset="UTF-8">
+
+  <!-- Définit la compatibilité avec le moteur de rendu d'Internet Explorer -->
   <meta content="IE=Edge" http-equiv="X-UA-Compatible">
+
+  <!-- Description de l'application affichée dans certaines informations Web -->
   <meta name="description" content="A new Flutter project.">
 
-  <!-- iOS meta tags & icons -->
+  <!-- Configuration pour les appareils iOS -->
   <meta name="mobile-web-app-capable" content="yes">
+
+  <!-- Définit le style de la barre d'état sur iOS -->
   <meta name="apple-mobile-web-app-status-bar-style" content="black">
+
+  <!-- Nom affiché lorsque l'application est ajoutée à l'écran d'accueil iOS -->
   <meta name="apple-mobile-web-app-title" content="repertoire_app">
+
+  <!-- Icône utilisée sur les appareils Apple -->
   <link rel="apple-touch-icon" href="icons/Icon-192.png">
 
-  <!-- Favicon -->
-  <link rel="icon" type="image/png" href="favicon.png"/>
+  <!-- Icône affichée dans l'onglet du navigateur -->
+  <link rel="icon" type="image/png" href="favicon.png" />
 
+  <!-- Titre affiché dans l'onglet du navigateur -->
   <title>repertoire_app</title>
+
+  <!-- Fichier contenant les métadonnées de l'application Web -->
   <link rel="manifest" href="manifest.json">
 </head>
+
 <body>
   <!--
-    You can customize the "flutter_bootstrap.js" script.
-    This is useful to provide a custom configuration to the Flutter loader
-    or to give the user feedback during the initialization process.
-
-    For more details:
-    * https://docs.flutter.dev/platform-integration/web/initialization
+    Charge le script de démarrage Flutter Web.
+    Ce script initialise le chargement de l'application Flutter
+    et permet d'afficher l'interface construite avec les widgets Dart.
   -->
+
+  <!-- async permet au navigateur de charger le script de manière asynchrone -->
   <script src="flutter_bootstrap.js" async></script>
 </body>
+
 </html>

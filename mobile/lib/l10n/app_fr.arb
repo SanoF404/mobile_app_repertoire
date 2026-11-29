@@ -26,6 +26,16 @@
   "requestTimeout": "Délai dépassé. Réessayez.",
   "sessionExpired": "Session expirée. Reconnectez-vous.",
   "unknownError": "Une erreur est survenue.",
+  "contactNotFound": "Ce contact n'existe plus.",
+  "invalidInput": "Vérifiez les informations saisies.",
+  "configurationError": "Configuration API invalide. Utilisez une URL HTTPS. HTTP est reserve au developpement local explicitement autorise.",
+  "rateLimitReached": "Vous envoyez trop de demandes. Réessayez plus tard.",
+  "contactQuotaReached": "Vous avez atteint la limite de 5 000 contacts.",
+  "requestTooLarge": "La requête est trop volumineuse.",
+  "nameTooLong": "Le nom ne peut pas dépasser 80 caractères.",
+  "invalidResponse": "La réponse du serveur est invalide. Réessayez.",
+  "invalidCredentials": "Adresse e-mail ou mot de passe incorrect.",
+  "emailAlreadyUsed": "Cette adresse e-mail est déjà utilisée.",
   "welcome": "Bienvenue",
   "getStarted": "Commençons",
   "emailAddress": "Adresse e-mail",
@@ -40,6 +50,8 @@
   "fillAllFields": "Remplissez tous les champs.",
   "invalidEmail": "Adresse e-mail invalide.",
   "passwordTooShort": "Le mot de passe doit contenir au moins 8 caractères.",
+  "passwordTooLong": "Le mot de passe ne peut pas dépasser 128 points de code Unicode.",
+  "passwordInvalidUnicode": "Le mot de passe contient une séquence Unicode invalide.",
   "passwordsMismatch": "Les mots de passe ne correspondent pas.",
   "ok": "OK",
   "contactCount": "{count, plural, =0{Aucun contact} =1{1 contact} other{{count} contacts}}",
@@ -49,5 +61,6 @@
         "type": "int"
       }
     }
-  }
+  },
+  "logoutServerNotConfirmed": "Déconnexion locale effectuée ; le serveur n’a pas confirmé la révocation de la session."
 }

@@ -37,6 +37,16 @@ void main() {
     expect(validateTelephone('981'), 'Numéro invalide');
   });
 
+  test('validateTelephone : refuse les signes sans chiffre', () {
+    expect(validateTelephone('------'), isNotNull);
+    expect(validateTelephone('+ ---'), isNotNull);
+  });
+
+  test('validateContact : limite les noms à 80 caractères', () {
+    expect(validateContactName('a' * 80), isNull);
+    expect(validateContactName('a' * 81), ContactValidationIssue.nameTooLong);
+  });
+
   test('validateTelephone : lettres refusées', () {
     expect(validateTelephone('98a23456'), 'Numéro invalide');
   });

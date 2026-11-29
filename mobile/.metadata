@@ -1,30 +1,56 @@
-# This file tracks properties of this Flutter project.
-# Used by Flutter tool to assess capabilities and perform upgrades etc.
+
+# Ce fichier conserve les propriétés techniques du projet Flutter
+
+# Flutter l'utilise notamment pour identifier le projet
+
+# et gérer certaines opérations de mise à niveau
+
 #
-# This file should be version controlled and should not be manually edited.
+
+# Ce fichier doit être versionné dans Git
+
+# Il ne doit normalement pas être modifié manuellement
 
 version:
+
+# Identifiant de la révision Flutter utilisée lors de la création
+
+# ou de la mise à jour des métadonnées du projet
+
   revision: "abaf9c523780a608bd46686fd5e53740a07077f8"
+
+# Canal de distribution Flutter utilisé
+
+# stable correspond au canal stable
+
   channel: "stable"
+
+# Indique que le projet est une application Flutter
+
+# et non un package ou un plugin
 
 project_type: app
 
-# Tracks metadata for the flutter migrate command
+# Informations utilisées par l'outil de migration Flutter
+
 migration:
   platforms:
+    # Métadonnées de la plateforme racine du projet.
     - platform: root
       create_revision: abaf9c523780a608bd46686fd5e53740a07077f8
       base_revision: abaf9c523780a608bd46686fd5e53740a07077f8
+
+    # Métadonnées relatives à la plateforme Web.
     - platform: web
       create_revision: abaf9c523780a608bd46686fd5e53740a07077f8
       base_revision: abaf9c523780a608bd46686fd5e53740a07077f8
 
-  # User provided section
+# Section contenant les informations fournies par le développeur
 
-  # List of Local paths (relative to this file) that should be
-  # ignored by the migrate tool.
-  #
-  # Files that are not part of the templates will be ignored by default.
+# Liste des fichiers locaux que l'outil de migration
+
+# doit ignorer lors de ses opérations
+
   unmanaged_files:
     - 'lib/main.dart'
     - 'ios/Runner.xcodeproj/project.pbxproj'

@@ -88,6 +88,38 @@ class AppLocalizationsAr extends AppLocalizations {
   String get unknownError => 'حدث خطأ ما.';
 
   @override
+  String get contactNotFound => 'جهة الاتصال هذه لم تعد موجودة.';
+
+  @override
+  String get invalidInput => 'يرجى التحقق من المعلومات المدخلة.';
+
+  @override
+  String get configurationError =>
+      'إعداد API غير صالح. استخدم HTTPS. يسمح بـ HTTP للتطوير المحلي فقط عند تفعيله صراحة.';
+
+  @override
+  String get rateLimitReached => 'تم تجاوز الحد. حاول مرة أخرى لاحقاً.';
+
+  @override
+  String get contactQuotaReached => 'تم الوصول إلى الحد الأقصى لجهات الاتصال.';
+
+  @override
+  String get requestTooLarge => 'حجم الطلب أكبر من المسموح.';
+
+  @override
+  String get nameTooLong => 'يجب ألا يتجاوز الاسم 80 حرفًا.';
+
+  @override
+  String get invalidResponse => 'استجابة الخادم غير صالحة. حاول مرة أخرى.';
+
+  @override
+  String get invalidCredentials =>
+      'البريد الإلكتروني أو كلمة المرور غير صحيحة.';
+
+  @override
+  String get emailAlreadyUsed => 'عنوان البريد الإلكتروني مستخدم بالفعل.';
+
+  @override
   String get welcome => 'مرحبًا';
 
   @override
@@ -131,6 +163,14 @@ class AppLocalizationsAr extends AppLocalizations {
       'يجب أن تحتوي كلمة المرور على 8 أحرف على الأقل.';
 
   @override
+  String get passwordTooLong =>
+      'يجب ألا يتجاوز طول كلمة المرور 128 نقطة ترميز Unicode.';
+
+  @override
+  String get passwordInvalidUnicode =>
+      'كلمة المرور تحتوي على تسلسل Unicode غير صالح.';
+
+  @override
   String get passwordsMismatch => 'كلمتا المرور غير متطابقتين.';
 
   @override
@@ -148,4 +188,8 @@ class AppLocalizationsAr extends AppLocalizations {
     );
     return '$_temp0';
   }
+
+  @override
+  String get logoutServerNotConfirmed =>
+      'تم تسجيل الخروج من هذا الجهاز، لكن الخادم لم يؤكد إلغاء الجلسة.';
 }

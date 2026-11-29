@@ -254,6 +254,66 @@ abstract class AppLocalizations {
   /// **'Une erreur est survenue.'**
   String get unknownError;
 
+  /// No description provided for @contactNotFound.
+  ///
+  /// In fr, this message translates to:
+  /// **'Ce contact n\'existe plus.'**
+  String get contactNotFound;
+
+  /// No description provided for @invalidInput.
+  ///
+  /// In fr, this message translates to:
+  /// **'Vérifiez les informations saisies.'**
+  String get invalidInput;
+
+  /// No description provided for @configurationError.
+  ///
+  /// In fr, this message translates to:
+  /// **'Configuration API invalide. Utilisez une URL HTTPS. HTTP est reserve au developpement local explicitement autorise.'**
+  String get configurationError;
+
+  /// No description provided for @rateLimitReached.
+  ///
+  /// In fr, this message translates to:
+  /// **'Vous envoyez trop de demandes. Réessayez plus tard.'**
+  String get rateLimitReached;
+
+  /// No description provided for @contactQuotaReached.
+  ///
+  /// In fr, this message translates to:
+  /// **'Vous avez atteint la limite de 5 000 contacts.'**
+  String get contactQuotaReached;
+
+  /// No description provided for @requestTooLarge.
+  ///
+  /// In fr, this message translates to:
+  /// **'La requête est trop volumineuse.'**
+  String get requestTooLarge;
+
+  /// No description provided for @nameTooLong.
+  ///
+  /// In fr, this message translates to:
+  /// **'Le nom ne peut pas dépasser 80 caractères.'**
+  String get nameTooLong;
+
+  /// No description provided for @invalidResponse.
+  ///
+  /// In fr, this message translates to:
+  /// **'La réponse du serveur est invalide. Réessayez.'**
+  String get invalidResponse;
+
+  /// No description provided for @invalidCredentials.
+  ///
+  /// In fr, this message translates to:
+  /// **'Adresse e-mail ou mot de passe incorrect.'**
+  String get invalidCredentials;
+
+  /// No description provided for @emailAlreadyUsed.
+  ///
+  /// In fr, this message translates to:
+  /// **'Cette adresse e-mail est déjà utilisée.'**
+  String get emailAlreadyUsed;
+
   /// No description provided for @welcome.
   ///
   /// In fr, this message translates to:
@@ -338,6 +398,18 @@ abstract class AppLocalizations {
   /// **'Le mot de passe doit contenir au moins 8 caractères.'**
   String get passwordTooShort;
 
+  /// No description provided for @passwordTooLong.
+  ///
+  /// In fr, this message translates to:
+  /// **'Le mot de passe ne peut pas dépasser 128 points de code Unicode.'**
+  String get passwordTooLong;
+
+  /// No description provided for @passwordInvalidUnicode.
+  ///
+  /// In fr, this message translates to:
+  /// **'Le mot de passe contient une séquence Unicode invalide.'**
+  String get passwordInvalidUnicode;
+
   /// No description provided for @passwordsMismatch.
   ///
   /// In fr, this message translates to:
@@ -355,6 +427,12 @@ abstract class AppLocalizations {
   /// In fr, this message translates to:
   /// **'{count, plural, =0{Aucun contact} =1{1 contact} other{{count} contacts}}'**
   String contactCount(int count);
+
+  /// No description provided for @logoutServerNotConfirmed.
+  ///
+  /// In fr, this message translates to:
+  /// **'Déconnexion locale effectuée ; le serveur n’a pas confirmé la révocation de la session.'**
+  String get logoutServerNotConfirmed;
 }
 
 class _AppLocalizationsDelegate

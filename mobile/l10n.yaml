@@ -1,4 +1,13 @@
+
+# Dossier contenant les fichiers de traduction au format ARB.
 arb-dir: lib/l10n
+
+# Fichier ARB utilisé comme modèle principal.
+# Ici, le français sert de langue de référence.
 template-arb-file: app_fr.arb
+
+# Nom du fichier Dart principal généré automatiquement.
 output-localization-file: app_localizations.dart
+
+# Dossier dans lequel Flutter génère les fichiers de localisation.
 output-dir: lib/l10n

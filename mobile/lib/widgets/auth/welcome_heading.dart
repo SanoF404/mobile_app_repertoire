@@ -9,11 +9,18 @@ class WelcomeHeading extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    // Récupère les textes correspondant à la langue actuellement sélectionnée.
     final strings = AppLocalizations.of(context)!;
+
+    // Column organise les deux textes verticalement.
     return Column(
+      // La colonne prend uniquement la hauteur nécessaire à ses éléments.
       mainAxisSize: MainAxisSize.min,
+
+      // Aligne les textes sur le côté gauche.
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
+        // Affiche le titre principal traduit.
         Text(
           strings.welcome,
           style: const TextStyle(
@@ -23,7 +30,11 @@ class WelcomeHeading extends StatelessWidget {
             letterSpacing: -1,
           ),
         ),
+
+        // Ajoute un espace vertical de 4 pixels logiques.
         const SizedBox(height: 4),
+
+        // Affiche le sous-titre traduit.
         Text(
           strings.getStarted,
           style: const TextStyle(fontSize: 22, color: AppColors.text),

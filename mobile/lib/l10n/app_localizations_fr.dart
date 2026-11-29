@@ -89,6 +89,40 @@ class AppLocalizationsFr extends AppLocalizations {
   String get unknownError => 'Une erreur est survenue.';
 
   @override
+  String get contactNotFound => 'Ce contact n\'existe plus.';
+
+  @override
+  String get invalidInput => 'Vérifiez les informations saisies.';
+
+  @override
+  String get configurationError =>
+      'Configuration API invalide. Utilisez une URL HTTPS. HTTP est reserve au developpement local explicitement autorise.';
+
+  @override
+  String get rateLimitReached =>
+      'Vous envoyez trop de demandes. Réessayez plus tard.';
+
+  @override
+  String get contactQuotaReached =>
+      'Vous avez atteint la limite de 5 000 contacts.';
+
+  @override
+  String get requestTooLarge => 'La requête est trop volumineuse.';
+
+  @override
+  String get nameTooLong => 'Le nom ne peut pas dépasser 80 caractères.';
+
+  @override
+  String get invalidResponse =>
+      'La réponse du serveur est invalide. Réessayez.';
+
+  @override
+  String get invalidCredentials => 'Adresse e-mail ou mot de passe incorrect.';
+
+  @override
+  String get emailAlreadyUsed => 'Cette adresse e-mail est déjà utilisée.';
+
+  @override
   String get welcome => 'Bienvenue';
 
   @override
@@ -132,6 +166,14 @@ class AppLocalizationsFr extends AppLocalizations {
       'Le mot de passe doit contenir au moins 8 caractères.';
 
   @override
+  String get passwordTooLong =>
+      'Le mot de passe ne peut pas dépasser 128 points de code Unicode.';
+
+  @override
+  String get passwordInvalidUnicode =>
+      'Le mot de passe contient une séquence Unicode invalide.';
+
+  @override
   String get passwordsMismatch => 'Les mots de passe ne correspondent pas.';
 
   @override
@@ -148,4 +190,8 @@ class AppLocalizationsFr extends AppLocalizations {
     );
     return '$_temp0';
   }
+
+  @override
+  String get logoutServerNotConfirmed =>
+      'Déconnexion locale effectuée ; le serveur n’a pas confirmé la révocation de la session.';
 }

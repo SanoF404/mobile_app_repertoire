@@ -3,6 +3,7 @@ import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:provider/provider.dart';
 import 'package:repertoire_app/l10n/app_localizations.dart';
 import 'package:repertoire_app/models/contact.dart';
+import 'package:repertoire_app/models/contact_validator.dart';
 import 'package:repertoire_app/providers/contacts_model.dart';
 import 'package:repertoire_app/providers/locale_model.dart';
 import 'package:repertoire_app/routes/route_names.dart';
@@ -35,7 +36,32 @@ class MemoryRepository implements ContactRepository {
   int _next = 100;
 
   @override
-  Future<List<Contact>> lister() async => List.of(data);
+  Future<ContactPage> lister({
+    required int limit,
+    required int offset,
+    required String query,
+  }) async {
+    final text = query.trim().toLowerCase();
+    final digits = normaliserTelephone(text);
+    final matches = data.where((contact) {
+      if (text.isEmpty) return true;
+      return contact.nomComplet.toLowerCase().contains(text) ||
+          contact.telephone.toLowerCase().contains(text) ||
+          (digits.isNotEmpty &&
+              normaliserTelephone(contact.telephone).contains(digits));
+    }).toList();
+    final start = offset < 0
+        ? 0
+        : offset > matches.length
+        ? matches.length
+        : offset;
+    final requestedEnd = start + limit;
+    final end = requestedEnd > matches.length ? matches.length : requestedEnd;
+    return ContactPage(
+      contacts: matches.sublist(start, end),
+      totalCount: matches.length,
+    );
+  }
 
   @override
   Future<Contact> ajouter(Contact contact) async {
@@ -59,7 +85,11 @@ class MemoryRepository implements ContactRepository {
 /// Faux dépôt en échec : simule un réseau coupé.
 class RepoKO implements ContactRepository {
   @override
-  Future<List<Contact>> lister() async => throw ServerUnreachableException();
+  Future<ContactPage> lister({
+    required int limit,
+    required int offset,
+    required String query,
+  }) async => throw ServerUnreachableException();
 
   @override
   Future<Contact> ajouter(Contact contact) async =>
@@ -97,6 +127,7 @@ Widget testApp(
     ],
     home: home,
     routes: {
+      RouteNames.login: (_) => const Scaffold(body: Text('login-screen')),
       RouteNames.addContact: (_) => const AddContactScreen(),
       RouteNames.detail: (_) => const DetailScreen(),
     },
